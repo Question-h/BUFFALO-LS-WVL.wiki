@@ -1,2 +1,3 @@
-Welcome to the BUFFALO-LS-WVL wiki!
-1.Make the tll work:
+# Welcome to the BUFFALO-LS-WVL wiki!
+## Openwrt for Baffalo LS-WVL/E boot heard drive
+1. 
